@@ -1,3 +1,3 @@
 Libraries
 
-[Image Downloading and Cropping]
+Image Downloading and Cropping [(promises)](ImageryWithPromises)
